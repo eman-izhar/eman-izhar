@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:081830,50:1B5A8A,100:00A9D9&height=220&section=header&text=Eman%20Izhar&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Graphic%20Designer%20%26%20Web%20Developer&descAlignY=58&descSize=20&animation=fadeIn" width="100%" alt="Eman Izhar — Graphic Designer and Web Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:081830,50:1B5A8A,100:00A9D9&height=220&section=header&text=Eman%20Izhar&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Graphic%20Designer%20%26amp%3B%20Web%20Developer&descAlignY=58&descSize=20&animation=fadeIn" width="100%" alt="Eman Izhar — Graphic Designer and Web Developer" />
 
 <a href="https://github.com/eman-izhar">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=00A9D9&center=true&vCenter=true&width=620&lines=Brand+Identity+%26+Social+Media+Design;React+%2B+Next.js+Websites;Design+that+looks+good.+Code+that+works.;Faisalabad+%E2%86%92+Worldwide" alt="Typing introduction" />
