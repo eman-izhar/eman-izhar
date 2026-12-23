@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:081830,50:1B5A8A,100:00A9D9&height=220&section=header&text=Eman%20Izhar&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Graphic%20Designer%20%26amp%3B%20Web%20Developer&descAlignY=58&descSize=20&animation=fadeIn" width="100%" alt="Eman Izhar — Graphic Designer and Web Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:081830,50:1B5A8A,100:00A9D9&height=220&section=header&text=Eman%20Izhar&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Graphic%20Designer%20%26%20Web%20Developer&descAlignY=58&descSize=20&animation=fadeIn" width="100%" alt="Eman Izhar — Graphic Designer and Web Developer" />
 
 <a href="https://github.com/eman-izhar">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=00A9D9&center=true&vCenter=true&width=620&lines=Brand+Identity+%26+Social+Media+Design;React+%2B+Next.js+Websites;Design+that+looks+good.+Code+that+works.;Faisalabad+%E2%86%92+Worldwide" alt="Typing introduction" />
@@ -30,7 +30,7 @@
 |---|---|---|
 | 🏠 **[Pixel Estate Media](https://pixelestateoffical.vercel.app/)** | Website for a real-estate photo-editing business | Next.js · Tailwind |
 | 🌱 **[Grass Replacement AI](https://grassai-mu.vercel.app/)** | In-browser AI tool that repairs patchy lawns in real-estate photos | Python · JavaScript |
-| 📝 **[Notes App](https://github.com/eman-izhar/notes-app)** | Notes app with a clean, fast interface | React · Vite · Tailwind |
+| 🎵 **[Sonora — Music App](https://music-app-sepia-theta.vercel.app/)** | Full-stack music streaming app with auth & uploads | React · Node.js · MongoDB |
 | 👥 **[EMS](https://github.com/eman-izhar/EMS)** | Employee management system with admin & employee dashboards | React · Vite |
 
 ## 🛠️ Tech Stack
